@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ゴブレット三目並べ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>ゴブレット三目並べ</h1>
+    <div id="game-container">
+        <div id="rules-container">
+            <h2>ゲームのルール</h2>
+            <ul>
+                <li><b>目的:</b> 自分のコマを縦・横・斜めのいずれかに3つ並べたら勝利。</li>
+                <li><b>コマ:</b> 大・中・小の3種類のコマがあります。</li>
+                <li><b>手番の行動:</b> 以下のいずれかを選んで実行します。
+                    <ul>
+                        <li><b>手持ちのコマを置く:</b> 手持ちのコマを空いているマスに置くか、盤上のより小さいコマの上に被せます。</li>
+                        <li><b>盤上のコマを動かす:</b> 盤上の一番上にある自分のコマを、隣接するマス（上下左右斜め8方向）のより小さいコマの上、または空いているマスに移動させます。移動元のマスには、その下にあったコマが残ります。</li>
+                    </ul>
+                </li>
+                <li><b>引き分け:</b> どちらのプレイヤーも有効な手を打てなくなった場合、引き分けとなります。</li>
+            </ul>
+        </div>
+        <div class="player-pieces" id="player1-pieces">
+            <h2>プレイヤー 1 (青)</h2>
+            <!-- Player 1's pieces will be generated here -->
+        </div>
+        <div id="board-container">
+            <div id="game-board">
+                <!-- The 3x3 grid will be generated here -->
+            </div>
+            <div id="status-area">
+                <p id="status-message">プレイヤー1の番です</p>
+                <button id="reset-button">リセット</button>
+            </div>
+        </div>
+        <div class="player-pieces" id="player2-pieces">
+            <h2>CPU (赤)</h2>
+            <!-- Player 2's pieces will be generated here -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
